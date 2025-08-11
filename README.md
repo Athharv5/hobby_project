@@ -27,7 +27,8 @@ The design was created in **Figma** and focuses on **clarity, visual hierarchy, 
 ---
 
 ## 📸 Preview
-![Nike Air Max UI](./assets/preview.png)
+<img width="1610" height="931" alt="image" src="https://github.com/user-attachments/assets/bb5e412d-3e06-4500-aa92-28ccb85667ac" />
+
 
 ---
 
